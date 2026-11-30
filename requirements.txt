@@ -1,0 +1,8 @@
+# PROCURE — Multi-Agent Procurement Assistant
+# Verified Nov 2026 with: crewai 1.15.45, gradio 6.32, tavily-python 0.7, scrapegraph-py 2.3
+crewai[tools,anthropic,google-genai]>=1.15,<2
+gradio>=6.0,<7
+tavily-python>=0.7
+scrapegraph-py>=2.0,<3
+pydantic>=2.7
+python-dotenv>=1.0
